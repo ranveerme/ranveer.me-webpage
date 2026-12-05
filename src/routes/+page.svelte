@@ -1,6 +1,10 @@
 <script lang="ts">
   import Hero from "$src/lib/components/Hero.svelte"
   import FeaturedStudy from "$src/lib/components/FeaturedStudy.svelte"
+  import Link from "$src/lib/components/Link.svelte"
+  import type { PageData } from "./$types"
+
+  export let data: PageData
 </script>
 
 <svelte:head>
@@ -78,6 +82,15 @@
 </section>
 
 <FeaturedStudy />
+
+<section class="mt-16">
+  <div class="mb-4 flex flex-wrap items-baseline justify-between gap-3">
+    <h2 class="text-2xl font-bold tracking-tight text-white">More writing</h2>
+    <Link href="/journal" className="text-sm font-semibold text-gray-300 hover:text-white">
+      All {data.total} posts →
+    </Link>
+  </div>
+</section>
 
 <style>
 </style>
