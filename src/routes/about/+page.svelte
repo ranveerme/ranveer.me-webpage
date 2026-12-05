@@ -40,6 +40,12 @@
         </p>
 
         <p>
+          Alongside my degree I'm on the SEO London careers programme. Before university I worked
+          as a classroom assistant at a tuition centre, and I led a team that won a commercial
+          property case competition with SEGRO.
+        </p>
+
+        <p>
           This website is where I write about things I find interesting, document projects I'm
           working on, and develop ideas as I learn more.
         </p>
