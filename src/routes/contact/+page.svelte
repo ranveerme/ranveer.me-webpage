@@ -98,6 +98,11 @@
       </div>
     </a>
   </div>
+
+  <p class="cv-note" in:fade={{ duration: 300, delay: 350 }}>
+    My CV is available on request. <a href="mailto:singh@ranveer.me">Email</a> me and I'll send
+    it over.
+  </p>
 </PageContainer>
 
 <style>
@@ -146,6 +151,15 @@
   .contact-card p {
     margin: 0;
     color: rgba(255, 255, 255, 0.65);
+  }
+
+  .cv-note {
+    margin-top: 2rem;
+    color: rgba(255, 255, 255, 0.65);
+  }
+
+  .cv-note a {
+    color: var(--color-primary);
   }
 
   @media (max-width: 900px) {
