@@ -2,6 +2,7 @@
   import Hero from "$src/lib/components/Hero.svelte"
   import FeaturedStudy from "$src/lib/components/FeaturedStudy.svelte"
   import Link from "$src/lib/components/Link.svelte"
+  import PostCard from "$src/lib/components/PostCard.svelte"
   import type { PageData } from "./$types"
 
   export let data: PageData
@@ -89,6 +90,12 @@
     <Link href="/journal" className="text-sm font-semibold text-gray-300 hover:text-white">
       All {data.total} posts →
     </Link>
+  </div>
+
+  <div class="grid gap-8 sm:grid-cols-2">
+    {#each data.posts as post (post.slug)}
+      <PostCard {post} />
+    {/each}
   </div>
 </section>
 
