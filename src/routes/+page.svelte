@@ -1,5 +1,6 @@
 <script lang="ts">
   import Hero from "$src/lib/components/Hero.svelte"
+  import FeaturedStudy from "$src/lib/components/FeaturedStudy.svelte"
 </script>
 
 <svelte:head>
@@ -75,6 +76,8 @@
 <section>
   <Hero />
 </section>
+
+<FeaturedStudy />
 
 <style>
 </style>
